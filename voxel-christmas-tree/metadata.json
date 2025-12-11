@@ -1,0 +1,5 @@
+{
+  "name": "Voxel Christmas Tree",
+  "description": "A 3D Minecraft-style voxel Christmas tree with music and animated snow, built with React and Canvas.",
+  "requestFramePermissions": []
+}
